@@ -4,6 +4,8 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables
 css buttons generator
 http://www.bestcssbuttongenerator.com/#/30
 
+html to image
+http://stackoverflow.com/questions/10042388/program-that-convert-html-to-image
 
 | version       | platform      | size  | Link | status |
 | ------------- |:-------------:| -----:|------|--------|
