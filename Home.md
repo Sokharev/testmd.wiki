@@ -1,6 +1,11 @@
-| version       | platform      | size  | Link |
-| ------------- |:-------------:| -----:|------|
-| 0.0.123      | **ios** | 52mb  |[![](http://dabuttonfactory.com/button.png?t=Download+ota&f=Calibri-Bold&ts=24&tc=fff&tshs=1&tshc=000&hp=20&vp=8&c=5&bgt=gradient&bgc=3d85c6&ebgc=073763)](http://www.e1.ru)|
+helper
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables
+
+
+| version       | platform      | size  | Link | status |
+| ------------- |:-------------:| -----:|------|--------|
+| 0.0.123      | **ios** | 52mb  |[![](http://dabuttonfactory.com/button.png?t=Download+ota&f=Calibri-Bold&ts=24&tc=fff&tshs=1&tshc=000&hp=20&vp=8&c=5&bgt=gradient&bgc=3d85c6&ebgc=073763)](http://www.e1.ru)| :hankey:  |
+| 0.0.123      | **android** | 50mb  |[![](http://dabuttonfactory.com/button.png?t=Download+ota&f=Calibri-Bold&ts=24&tc=fff&tshs=1&tshc=000&hp=20&vp=8&c=5&bgt=gradient&bgc=3d85c6&ebgc=073763)](http://www.e1.ru)| :+1:   |
 
 
 
